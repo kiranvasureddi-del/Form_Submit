@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration</title>
+    <style>
+        body {
+            background: lightblue;
+        }
+        h {
+            font-size: 40px;
+        }
+        .heading{
+            margin:0px 25%;
+            animation: heading 4s infinite linear;
+            border-radius: 20%;
+        }
+        form{
+            margin-top: 5%;
+            margin-left: 20%;
+            margin-right: 20%;
+            animation: slide 1s;
+            padding: 10px;
+            border: 1px black solid;
+            border-radius: 20%;
+            box-shadow: 0px 5px 15px 5px lightslategray;
+        }
+        @keyframes slide {
+            from{
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to{
+                transform: translateY(0px);
+                opacity: 1;
+            }
+        }
+        @keyframes heading {
+            from{
+                box-shadow: 0px 4px 10px 1px rgb(255, 255, 255);
+            }
+            to{
+                box-shadow: 0px -4px 10px 1px rgb(0, 0, 0);
+            }
+        }
+        label {
+            font-size: 20px;
+
+        }
+        input {
+            position: relative;
+            left: 1%;
+            border-radius: 20%;
+            font-size: 15px;
+            height: 25px;
+            width: 250px;
+            border: 2px black solid;
+            background-color:lightgrey;
+            color: white;
+        }   
+        button {
+            font-size: 15px;
+            height: 25px;
+            border-radius: 15%;
+            font-weight: bolder;
+            width: 80px;
+            background-image: url(bg_img.webp);
+            animation: btns 4s infinite linear;
+        }
+        input:hover{
+            box-shadow: 0px 1px 3px 1px  rgb(40, 3, 57);
+        }
+        @keyframes btns{
+            0%{
+                background-position: top;
+            }
+            50%{
+                background-position: bottom;
+            }
+            100%{
+                background-position: top;
+            }
+        }
+
+    </style>
+</head>
+<body style="text-align: center;">
+    <div class="heading">
+        <h><b>REGISTRATION</b></h>
+    </div>
+    
+    <form style="padding-top: 30px;" method="post" action="index.php">
+        <label for="name">name:</label>
+
+        <input type="text" name="name" placeholder="enter-admin-name"><br><br>
+
+        <label for="id">ID:</label>
+        <input  name="id" placeholder="enter ID"><br><br>
+
+        <label for="mail">Email:</label>
+        <input type="email" name="mail" placeholder="Gmail"><br><br>
+
+        <label for="course">Course:</label>
+        <input type="text" name="course" placeholder="enter course"><br><br>
+
+        <button type="submit">SUBMIT</button>
+        <button type="reset">RESET</button>
+    </form>
+</body>
+</html>
